@@ -1,0 +1,5 @@
+{
+  "name": "Path Visualizer",
+  "description": "An interactive pathfinding algorithm visualizer. Compare Dijkstra, A*, BFS, DFS, and Greedy Best-First Search on a grid-based city map. Features real-time visualization, performance metrics, and detailed algorithm analysis.",
+  "requestFramePermissions": []
+}
