@@ -4,7 +4,7 @@ A high-performance interactive pathfinding visualizer built with **React 18**, *
 This project demonstrates advanced graph algorithms and hybrid rendering techniques to achieve 60 FPS performance on complex grids.
 
 ## 🚀 Live Demo
-(Will update soon ;)
+(https://path-visualizer-navigation.vercel.app/)
 
 ## ✨ Key Features
 * **Hybrid Rendering Engine:** Bypasses React Virtual DOM for O(1) imperative animations, sustaining 60 FPS.
